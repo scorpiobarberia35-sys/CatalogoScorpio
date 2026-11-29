@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Catálogo Nova</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="home"><header class="topbar"><a class="brand" href="index.html" id="brandName">CATÁLOGO NOVA</a><nav><a class="active" href="index.html">Catálogo</a><a href="#carrito">Carrito (<span id="navCount">0</span>)</a><a href="#contacto">Contacto</a><a href="pages/admin.html">Administrador</a></nav></header>
+<section class="hero" id="hero"><div class="hero-shade"><p class="eyebrow">PRODUCTOS · CALIDAD · PRECIO</p><h1 id="heroTitle">CATÁLOGO NOVA</h1><p class="hero-copy">Todo lo que necesitas, en un solo lugar</p><a class="gold-btn" href="#catalogo">Ver productos</a></div></section>
+<main class="wrap"><section class="intro"><p class="eyebrow">NUESTROS PRODUCTOS</p><h2 id="catalogo">Catálogo</h2><p>Busca por nombre o filtra por categoría.</p></section>
+<div class="catalog-tools"><input id="search" type="search" placeholder="Buscar producto" aria-label="Buscar producto"><select id="categoryFilter" aria-label="Categoría"></select></div>
+<div id="catalog" class="catalog"></div>
+<section class="panel" id="carrito"><p class="eyebrow">TU COMPRA</p><h2>Carrito</h2>
+<p id="cartEmpty" class="muted">Tu carrito está vacío. Agrega productos del catálogo con el botón “Agregar al carrito”.</p>
+<div id="cartWrap" class="hidden"><div class="table-scroll"><table class="sales-table cart-table"><thead><tr><th>Producto</th><th class="num">Costo</th><th class="num">Cantidad</th><th class="num">Subtotal</th><th></th></tr></thead><tbody id="cartBody"></tbody><tfoot><tr><td colspan="3">TOTAL</td><td id="cartTotal" class="num"></td><td></td></tr></tfoot></table></div><div class="inline-form"><button type="button" id="clearCart" class="outline-btn">Vaciar carrito</button></div></div>
+<h3>Datos para la factura</h3>
+<form id="invoiceForm" class="form-grid"><label>Nombre del cliente<input id="invClient" required maxlength="80"></label><label>CI / NIT (opcional)<input id="invCi" maxlength="20"></label><label>Teléfono (opcional)<input id="invPhone" maxlength="20"></label><div class="inline-form full"><button class="gold-btn" type="submit">Generar factura</button></div></form>
+<div id="invoiceArea"></div></section></main>
+<section class="panel hidden" id="contacto"><p class="eyebrow">CONTÁCTANOS</p><h2>Contacto y referencia</h2><div id="contactList" class="contact-list"></div><p id="contactRef" class="muted"></p></section>
+<div id="cartBar" class="cart-bar hidden"><span id="cartBarText"></span><a class="gold-btn" href="#carrito">Ver carrito</a></div>
+<div id="printArea"></div>
+<footer><span id="footerName">Catálogo Nova</span><span>Precios en bolivianos (Bs.)</span></footer><script src="js/factura.js"></script><script src="js/catalogo.js"></script></body></html>
